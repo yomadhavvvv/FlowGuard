@@ -1,0 +1,13 @@
+# Security and operating boundaries
+
+Accounts use salted scrypt with N=32,768, r=8 and p=1. A random session cookie expires after two hours. The database stores SHA-256 digests of session tokens and high-entropy ingestion keys. Key creation reveals the secret once. The dashboard supports revocation. HTTPS deployments must set SECURE_COOKIES=true. HttpOnly and SameSite=Lax are always enabled.
+
+Every private query scopes data to the authenticated application owner. Incident details additionally scope the incident ID to that application. Session mutations require the X-FlowGuard-Request header, which cross-origin JavaScript cannot set without a successful CORS preflight. The app does not enable cross-origin access. A public replay is readable without credentials. Guest identities can operate only a private demo. Application ownership grants administration of that personal workspace. Fine-grained team roles and invitations are outside this release.
+
+The API rejects chunked mutation requests and request bodies above 256 KiB. JSON batches have per-type constraints, finite numerical values, recent timestamps and bounded string lengths. Log ingestion removes control characters and replaces common credential assignments and bearer tokens. Redaction cannot identify every secret. Clients should filter sensitive payloads at the source. React renders telemetry and notes as text.
+
+Each lab run has one whitelisted service, intensity 1–3 and a duration of 5–60 seconds. The fault is an in-process delay or HTTP status response. Four listeners bind only to loopback in the worker. Experiments make eight bounded checkout requests per observation window. Rate caps apply to session creation, login, registration, ingestion, key creation and run starts. PostgreSQL enforces a single running scenario. Expiry is durable and the handlers also check a monotonic deadline. Stop cancels future fault windows and lets in-flight bounded calls finish. Reset clears only the caller's lab.
+
+Protect the container registry and artifact directory. Joblib loads trusted, shipped model files. There is no model upload endpoint. SQL queries bind identifiers supplied as values. Dynamic table names come from internal fixed lists. The runtime image uses an unprivileged user and the Compose app filesystems are read-only.
+
+Before an internet-facing rollout, configure TLS, back up and restore-test PostgreSQL, restrict registration, add shared rate limits and storage quotas, and arrange independent security review. In-memory limits operate per API process. High read concurrency, tenant-wide storage consumption, external identity, disaster recovery and formal compliance have not been verified. Do not use these incident predictions to automate remediation.

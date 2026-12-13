@@ -1,0 +1,81 @@
+{
+  "source": "https://huggingface.co/datasets/phamquiluan/RCAEval/resolve/8b6c06a7a15bcecdbf70b611a13b789c5925dc17",
+  "license": "MIT (dataset card)",
+  "method": "Post/pre five-minute median ratio of per-service p90 latency",
+  "cases": [
+    {
+      "case": "re2ob_checkoutservice_delay_1",
+      "rows": 1441,
+      "columns": 76,
+      "samples_before": 300,
+      "samples_after": 300,
+      "root_rank": 4,
+      "ratios": {
+        "emailservice": 47.69565217391305,
+        "paymentservice": 44.31231527093596,
+        "shippingservice": 29.1086956521739,
+        "checkoutservice": 19.561445022874267,
+        "frontend": 1.0922584176311825,
+        "cartservice": 1.0328465663875894,
+        "currencyservice": 1.0262415693629,
+        "productcatalogservice": 1.0135715909348257,
+        "adservice": 1.0005206592700593,
+        "recommendationservice": 0.995271991323042
+      },
+      "sha256": {
+        "metrics.parquet": "3a428e2e4792c6ceecd1e47c770477887b7c14c175347ac52b28011595d23088",
+        "inject_time.txt": "5b8132d68105c187d8aad124f7af4a8bdee399082a1fbf35f2f58aa9d1229d55"
+      }
+    },
+    {
+      "case": "re2ob_checkoutservice_delay_2",
+      "rows": 1441,
+      "columns": 76,
+      "samples_before": 300,
+      "samples_after": 300,
+      "root_rank": 4,
+      "ratios": {
+        "emailservice": 47.65446224256293,
+        "paymentservice": 34.9206349206349,
+        "shippingservice": 27.293111489199998,
+        "checkoutservice": 19.69967291109129,
+        "currencyservice": 1.1157285620661141,
+        "frontend": 1.0876346587699053,
+        "cartservice": 1.031354886249429,
+        "productcatalogservice": 1.0108265086868111,
+        "adservice": 1.0012877263581488,
+        "recommendationservice": 1.0007791866489433
+      },
+      "sha256": {
+        "metrics.parquet": "6c7d7e5038844fc6e3e66ae2561d57ba1bbb8c9950b8017433bfa5791daa269a",
+        "inject_time.txt": "f9b81dd59dde96ee541de8ff7df7dfd79ca262d1d9c5c67b3f75ba18887412e1"
+      }
+    },
+    {
+      "case": "re2ob_checkoutservice_delay_3",
+      "rows": 1441,
+      "columns": 76,
+      "samples_before": 300,
+      "samples_after": 300,
+      "root_rank": 4,
+      "ratios": {
+        "emailservice": 47.82608695652174,
+        "paymentservice": 36.93775556565198,
+        "shippingservice": 25.32596725262855,
+        "checkoutservice": 20.215517241379303,
+        "frontend": 1.0743120224017735,
+        "currencyservice": 1.024720572215145,
+        "cartservice": 1.0114696541344774,
+        "productcatalogservice": 1.0077619858282807,
+        "adservice": 0.9989045265834076,
+        "recommendationservice": 0.9971391610741055
+      },
+      "sha256": {
+        "metrics.parquet": "7fc076f546364b1f5c99701eb4c40756ebcedc3e841b5750f7bf8f9d4bf15a0a",
+        "inject_time.txt": "ed79a2203ec0ce69dd9e0481e12b1a263d895eda521b9c011df14d5fb51b01cd"
+      }
+    }
+  ],
+  "top1": 0.0,
+  "top3": 0.0
+}

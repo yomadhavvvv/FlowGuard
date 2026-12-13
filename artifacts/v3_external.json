@@ -1,0 +1,25 @@
+{
+  "source": "https://huggingface.co/datasets/phamquiluan/RCAEval/resolve/8b6c06a7a15bcecdbf70b611a13b789c5925dc17",
+  "cases": [
+    {
+      "case": "re2tt_ts-auth-service_cpu_1",
+      "sha256": "89dc1794060960e4dd47e3d4b24075bd6f5b768761fa86f51ed38c4748c8f955",
+      "status_counts": [
+        [
+          null,
+          1143435
+        ]
+      ]
+    },
+    {
+      "case": "re3tt_ts-auth-service_f1_1",
+      "sha256": "6b1588cac9ec8e92fc3d0c0b3292d9fc1d3ec654d411dbd794f3f9fbdb363cee",
+      "status_counts": [
+        [
+          null,
+          88159
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "detectors": {
+    "fixed": {
+      "f1": 0.8804347826086957,
+      "fpr": 0.012280701754385965,
+      "cutoff": 1.0932433781655562
+    },
+    "adaptive": {
+      "f1": 0.8858695652173914,
+      "fpr": 0.010526315789473684,
+      "cutoff": 1.0449522621538663
+    },
+    "ewma": {
+      "f1": 0.8315217391304348,
+      "fpr": 0.028070175438596492,
+      "cutoff": 1.376373626373624
+    },
+    "mad": {
+      "f1": 0.8943089430894309,
+      "fpr": 0.008771929824561403,
+      "cutoff": 6.25
+    },
+    "legacy_forest": {
+      "f1": 0.6153846153846154,
+      "fpr": 0.26666666666666666,
+      "cutoff": 0.5778756200577223
+    },
+    "new_forest": {
+      "f1": 0.6112359550561798,
+      "fpr": 0.19298245614035087,
+      "cutoff": 0.4620352284807702
+    },
+    "hybrid": {
+      "f1": 0.8858695652173914,
+      "fpr": 0.010526315789473684,
+      "cutoff": 1.0449522621538663
+    }
+  },
+  "classifiers": {
+    "logistic_basic": {
+      "macro_f1": 0.926600102406554,
+      "calibrated_log_loss": 0.2611615603182316,
+      "raw_log_loss": 0.3331464198278531,
+      "temperature": 0.7
+    },
+    "forest_basic": {
+      "macro_f1": 0.9279131758325243,
+      "calibrated_log_loss": 0.14737603696386978,
+      "raw_log_loss": 0.19452118053268078,
+      "temperature": 0.7
+    },
+    "xgboost_basic": {
+      "macro_f1": 0.9573125757336284,
+      "calibrated_log_loss": 0.1409019465043872,
+      "raw_log_loss": 0.13923696154483156,
+      "temperature": 0.7
+    },
+    "logistic_extended": {
+      "macro_f1": 0.9416060912771439,
+      "calibrated_log_loss": 0.21381710302187265,
+      "raw_log_loss": 0.2747914345889164,
+      "temperature": 0.7
+    },
+    "forest_extended": {
+      "macro_f1": 0.9414995168171212,
+      "calibrated_log_loss": 0.20143915103774668,
+      "raw_log_loss": 0.2683454107795891,
+      "temperature": 0.7
+    },
+    "xgboost_extended": {
+      "macro_f1": 0.9412435047865086,
+      "calibrated_log_loss": 0.19806931821793874,
+      "raw_log_loss": 0.19224058014242482,
+      "temperature": 0.7
+    },
+    "logistic_no_history": {
+      "macro_f1": 0.9416060912771439,
+      "calibrated_log_loss": 0.219377035035749,
+      "raw_log_loss": 0.2813173251344303,
+      "temperature": 0.7
+    },
+    "forest_no_history": {
+      "macro_f1": 0.9398354533784572,
+      "calibrated_log_loss": 0.20638878222479684,
+      "raw_log_loss": 0.27694960445582084,
+      "temperature": 0.7
+    },
+    "xgboost_no_history": {
+      "macro_f1": 0.9575963961394001,
+      "calibrated_log_loss": 0.18590599760543686,
+      "raw_log_loss": 0.18070370401203276,
+      "temperature": 0.7
+    }
+  },
+  "rankers": {
+    "local": {
+      "top1": 0.7,
+      "top3": 0.9,
+      "mrr": 0.7888888888888889,
+      "coverage": 0.9
+    },
+    "peer": {
+      "top1": 0.7333333333333333,
+      "top3": 0.9,
+      "mrr": 0.8111111111111111,
+      "coverage": 0.9
+    },
+    "no_peer": {
+      "top1": 0.7,
+      "top3": 0.9,
+      "mrr": 0.7888888888888889,
+      "coverage": 0.9
+    },
+    "no_error": {
+      "top1": 0.3333333333333333,
+      "top3": 0.8333333333333334,
+      "mrr": 0.5833333333333334,
+      "coverage": 0.9
+    },
+    "error": {
+      "top1": 0.2,
+      "top3": 0.8666666666666667,
+      "mrr": 0.4972222222222223,
+      "coverage": 0.9
+    },
+    "latency": {
+      "top1": 0.43333333333333335,
+      "top3": 0.8333333333333334,
+      "mrr": 0.6222222222222221,
+      "coverage": 0.9
+    },
+    "anomaly": {
+      "top1": 0.3333333333333333,
+      "top3": 0.9,
+      "mrr": 0.6055555555555555,
+      "coverage": 0.9
+    }
+  },
+  "sha256": {
+    "development": "207c49d6f88ef79405ee1b0a4b8bf429ebac784a8ae9a32bf2262c00e2980f83",
+    "validation": "0b5465db71f32be884303655dfc9aa3f9df32001928c644460bd72adf49c004e"
+  },
+  "selected": {
+    "detector_name": "mad",
+    "cutoff": 6.25,
+    "classifier_name": "xgboost_no_history",
+    "temperature": 0.7,
+    "ranker": "peer",
+    "confidence": 0.5,
+    "reject_other": true
+  },
+  "bundle_sha256": "4e36375958fe8721a3f084a77e539e0243dea887286d16d2827fab9d162290cb"
+}

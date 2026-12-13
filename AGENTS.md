@@ -1,0 +1,1 @@
+Read README.md, PROGRESS.md, DECISIONS.md and KNOWN_ISSUES.md before changes. Preserve the separation of ground truth and telemetry. Exercise the real PostgreSQL path and the browser flow before shipping.

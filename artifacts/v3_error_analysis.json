@@ -1,0 +1,403 @@
+{
+  "misses": [
+    {
+      "run": 0,
+      "truth": "inventory",
+      "category": "backpressure",
+      "leader": "gateway",
+      "leader_score": 0.1452,
+      "root_score": null,
+      "root_errors": null,
+      "leader_exclusive_ratio": 1.0901062823115097
+    },
+    {
+      "run": 2,
+      "truth": "shipping",
+      "category": "errors",
+      "leader": "payments",
+      "leader_score": 0.0614,
+      "root_score": 0.0266,
+      "root_errors": 0.0,
+      "leader_exclusive_ratio": 1.2750164020469752
+    },
+    {
+      "run": 3,
+      "truth": "inventory",
+      "category": "deadline",
+      "leader": "gateway",
+      "leader_score": 0.1021,
+      "root_score": 0.0058,
+      "root_errors": 0.0,
+      "leader_exclusive_ratio": 0.7459270327670033
+    },
+    {
+      "run": 6,
+      "truth": "inventory",
+      "category": "latency",
+      "leader": "shipping",
+      "leader_score": 0.0501,
+      "root_score": 0.0146,
+      "root_errors": 0.0,
+      "leader_exclusive_ratio": 1.2548079128252507
+    },
+    {
+      "run": 7,
+      "truth": "payments",
+      "category": "backpressure",
+      "leader": "shipping",
+      "leader_score": 0.1547,
+      "root_score": 0.095,
+      "root_errors": 0.0,
+      "leader_exclusive_ratio": 0.6568771991901083
+    },
+    {
+      "run": 10,
+      "truth": "payments",
+      "category": "validation",
+      "leader": "gateway",
+      "leader_score": 0.1833,
+      "root_score": null,
+      "root_errors": null,
+      "leader_exclusive_ratio": 1.4189511150076357
+    },
+    {
+      "run": 16,
+      "truth": "payments",
+      "category": "validation",
+      "leader": "gateway",
+      "leader_score": 0.2751,
+      "root_score": 0.1216,
+      "root_errors": 0.125,
+      "leader_exclusive_ratio": 1.8578976395565454
+    },
+    {
+      "run": 18,
+      "truth": "inventory",
+      "category": "latency",
+      "leader": "gateway",
+      "leader_score": 0.1754,
+      "root_score": 0.0267,
+      "root_errors": 0.0,
+      "leader_exclusive_ratio": 1.6242186115224653
+    },
+    {
+      "run": 19,
+      "truth": "payments",
+      "category": "backpressure",
+      "leader": "gateway",
+      "leader_score": 0.2533,
+      "root_score": 0.142,
+      "root_errors": 0.25,
+      "leader_exclusive_ratio": 1.7415739873734428
+    },
+    {
+      "run": 20,
+      "truth": "shipping",
+      "category": "deadline",
+      "leader": "gateway",
+      "leader_score": 0.2348,
+      "root_score": null,
+      "root_errors": null,
+      "leader_exclusive_ratio": 1.3571586433875995
+    },
+    {
+      "run": 21,
+      "truth": "inventory",
+      "category": "latency",
+      "leader": "shipping",
+      "leader_score": 0.1417,
+      "root_score": 0.0056,
+      "root_errors": 0.0,
+      "leader_exclusive_ratio": 0.6848564670113294
+    },
+    {
+      "run": 22,
+      "truth": "payments",
+      "category": "validation",
+      "leader": "gateway",
+      "leader_score": 0.3024,
+      "root_score": 0.1688,
+      "root_errors": 0.3333333333333333,
+      "leader_exclusive_ratio": 2.1697979454028986
+    },
+    {
+      "run": 25,
+      "truth": "payments",
+      "category": "latency",
+      "leader": "inventory",
+      "leader_score": 0.03,
+      "root_score": 0.0267,
+      "root_errors": 0.0,
+      "leader_exclusive_ratio": 1.236139008343925
+    },
+    {
+      "run": 28,
+      "truth": "payments",
+      "category": "validation",
+      "leader": "gateway",
+      "leader_score": 0.3588,
+      "root_score": 0.3161,
+      "root_errors": 0.2857142857142857,
+      "leader_exclusive_ratio": 2.2431360070547193
+    },
+    {
+      "run": 30,
+      "truth": "inventory",
+      "category": "latency",
+      "leader": "gateway",
+      "leader_score": 0.1833,
+      "root_score": null,
+      "root_errors": null,
+      "leader_exclusive_ratio": 1.65565255463707
+    },
+    {
+      "run": 31,
+      "truth": "payments",
+      "category": "errors",
+      "leader": "gateway",
+      "leader_score": 0.0759,
+      "root_score": 0.0358,
+      "root_errors": 0.0,
+      "leader_exclusive_ratio": 1.0812149101844766
+    },
+    {
+      "run": 33,
+      "truth": "inventory",
+      "category": "validation",
+      "leader": "gateway",
+      "leader_score": 0.1038,
+      "root_score": 0.0617,
+      "root_errors": 0.14285714285714285,
+      "leader_exclusive_ratio": 1.0308695419703764
+    },
+    {
+      "run": 34,
+      "truth": "payments",
+      "category": "deadline",
+      "leader": "shipping",
+      "leader_score": 0.1547,
+      "root_score": 0.0805,
+      "root_errors": 0.125,
+      "leader_exclusive_ratio": 0.6314009946727999
+    },
+    {
+      "run": 35,
+      "truth": "shipping",
+      "category": "backpressure",
+      "leader": "gateway",
+      "leader_score": 0.1317,
+      "root_score": 0.0617,
+      "root_errors": 0.125,
+      "leader_exclusive_ratio": 1.347047077053282
+    },
+    {
+      "run": 36,
+      "truth": "inventory",
+      "category": "errors",
+      "leader": "payments",
+      "leader_score": 0.1937,
+      "root_score": 0.0571,
+      "root_errors": 0.14285714285714285,
+      "leader_exclusive_ratio": 1.5389581419761182
+    },
+    {
+      "run": 39,
+      "truth": "inventory",
+      "category": "latency",
+      "leader": "gateway",
+      "leader_score": 0.0725,
+      "root_score": 0.0,
+      "root_errors": 0.0,
+      "leader_exclusive_ratio": 0.8248926910058265
+    },
+    {
+      "run": 40,
+      "truth": "payments",
+      "category": "latency",
+      "leader": "gateway",
+      "leader_score": 0.3063,
+      "root_score": null,
+      "root_errors": null,
+      "leader_exclusive_ratio": 2.2144767972693247
+    },
+    {
+      "run": 41,
+      "truth": "shipping",
+      "category": "errors",
+      "leader": "gateway",
+      "leader_score": 0.1958,
+      "root_score": 0.1547,
+      "root_errors": 0.0,
+      "leader_exclusive_ratio": 1.6759513549030771
+    },
+    {
+      "run": 46,
+      "truth": "payments",
+      "category": "backpressure",
+      "leader": "gateway",
+      "leader_score": 0.0998,
+      "root_score": 0.0611,
+      "root_errors": 0.125,
+      "leader_exclusive_ratio": 1.3524716744160017
+    },
+    {
+      "run": 47,
+      "truth": "shipping",
+      "category": "deadline",
+      "leader": "gateway",
+      "leader_score": 0.1833,
+      "root_score": 0.1207,
+      "root_errors": 0.14285714285714285,
+      "leader_exclusive_ratio": 1.272899118027854
+    },
+    {
+      "run": 48,
+      "truth": "inventory",
+      "category": "validation",
+      "leader": "gateway",
+      "leader_score": 0.1864,
+      "root_score": 0.0992,
+      "root_errors": 0.125,
+      "leader_exclusive_ratio": 1.5563165774654073
+    }
+  ],
+  "counts": {
+    "fp/healthy/shipping": 55,
+    "correct/healthy/inventory": 35,
+    "correct/healthy/gateway": 37,
+    "correct/healthy/payments": 37,
+    "fp/healthy/inventory": 49,
+    "fp/healthy/gateway": 63,
+    "fp/healthy/payments": 47,
+    "fn/fault/gateway": 46,
+    "correct/fault/payments": 96,
+    "correct/fault/shipping": 119,
+    "correct/fault/inventory": 103,
+    "correct/fault/gateway": 104,
+    "fp/recovery/gateway": 17,
+    "fp/recovery/payments": 4,
+    "correct/recovery/inventory": 38,
+    "correct/recovery/shipping": 46,
+    "correct/healthy/shipping": 45,
+    "correct/recovery/gateway": 33,
+    "correct/recovery/payments": 38,
+    "fn/fault/shipping": 15,
+    "fp/recovery/shipping": 4,
+    "fn/fault/inventory": 10,
+    "fn/fault/payments": 15,
+    "fp/fault/shipping": 15,
+    "fp/fault/payments": 13,
+    "fp/fault/inventory": 11,
+    "fp/recovery/inventory": 4
+  },
+  "classification": {
+    "backpressure/backpressure": 8,
+    "latency/latency": 27,
+    "errors/latency": 10,
+    "errors/unknown": 9,
+    "errors/errors": 11,
+    "deadline/latency": 17,
+    "deadline/deadline": 12,
+    "validation/unknown": 8,
+    "validation/errors": 9,
+    "backpressure/unknown": 12,
+    "validation/latency": 12,
+    "backpressure/latency": 6,
+    "backpressure/errors": 3,
+    "latency/unknown": 1
+  },
+  "percentiles": {
+    "original/healthy": [
+      [
+        0.998,
+        0.999,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.135,
+        1.173,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.444,
+        1.628,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "original/affected": [
+      [
+        1.765,
+        1.059,
+        0.875,
+        0.0,
+        0.0
+      ],
+      [
+        8.96,
+        8.96,
+        1.0,
+        0.75,
+        0.75
+      ],
+      [
+        11.456,
+        11.456,
+        1.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "challenge/healthy": [
+      [
+        1.134,
+        1.16,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.719,
+        1.755,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        2.462,
+        3.074,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "challenge/affected": [
+      [
+        1.14,
+        1.231,
+        0.286,
+        0.0,
+        0.0
+      ],
+      [
+        2.296,
+        2.415,
+        0.667,
+        0.0,
+        0.0
+      ],
+      [
+        3.318,
+        3.318,
+        1.0,
+        0.716,
+        0.75
+      ]
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "batches": 32,
+  "concurrency": 4,
+  "events": 1024,
+  "elapsed_seconds": 0.5643894800000453,
+  "environment": "loopback, one FastAPI process, PostgreSQL 16, 32 metrics per batch",
+  "events_per_second": 1814.3499060257427,
+  "p50_ms": 67.53145100003621,
+  "p95_ms": 88.16745379995155
+}

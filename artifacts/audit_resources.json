@@ -1,0 +1,19 @@
+{
+  "duration_seconds": 12.219684409996262,
+  "scenario": "15s errors on payments, loopback client polling overview once per second",
+  "processes": {
+    "api": {
+      "peak_sampled_rss_mib": 166.6953125,
+      "mean_cpu_cores": 0.01309362784108499
+    },
+    "worker": {
+      "peak_sampled_rss_mib": 142.85546875,
+      "mean_cpu_cores": 0.053192863104407975
+    }
+  },
+  "database_bytes": 11948515,
+  "static_bytes": {
+    "replay.html": 1283147,
+    "index.html": 280406
+  }
+}
