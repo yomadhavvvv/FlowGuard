@@ -4,6 +4,18 @@ FlowGuard is an API observability and root cause analysis platform. Start with r
 
 ![FlowGuard overview showing measured requests, latency, a service graph and investigated incidents](docs/screenshots/overview-1440.png)
 
+[![CI Status](https://github.com/yomadhavvvv/FlowGuard/actions/workflows/verify.yml/badge.svg)](https://github.com/yomadhavvvv/FlowGuard/actions/workflows/verify.yml)
+
+[![Interactive Demo](https://img.shields.io/badge/Demo-Explore_FlowGuard-2ea88a)](https://flowguard-portfolio.vercel.app/)
+
+## Live Interactive Demo
+
+**https://flowguard-portfolio.vercel.app/**
+
+Explore recorded application telemetry, investigate incidents, inspect distributed traces and review machine learning evaluation results without installing any dependencies.
+
+The public demonstration uses recorded benchmark telemetry. The complete backend, live ML inference and interactive failure simulation laboratory are available through the Docker Compose deployment.
+
 ## Portfolio replay
 
 The release ZIP includes `portfolio/index.html` and `portfolio/replay.html`. From the extracted FlowGuard directory run `python3 -m http.server 4173 --bind 127.0.0.1 --directory portfolio` and open http://127.0.0.1:4173. The replay includes trace navigation, model evaluation and downloadable incident reports. It needs no account, database, training step or live cloud preview.
